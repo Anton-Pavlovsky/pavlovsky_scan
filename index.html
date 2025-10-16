@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ИП Павловский А.Ю. — Сканирование документов и перевод в архивную форму (PDF/A)</title>
+  <meta name="description" content="Профессиональное сканирование документов, OCR и перевод в архивную форму PDF/A. Подготовка к долгосрочному хранению, нумерация дел, именование, контроль качества, передача по защищённым каналам." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230f172a'/%3E%3Cpath d='M24 30h34a6 6 0 0 1 6 6v2h12v36a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6V36a6 6 0 0 1 6-6Zm40 10H28v34h52V40H64Z' fill='%23fff'/%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "ИП Павловский А.Ю.",
+    "image": "",
+    "url": "",
+    "telephone": "+7 (999) 123-45-67",
+    "email": "info@pavlovsky-scan.ru",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "",
+      "addressRegion": "",
+      "addressCountry": "RU"
+    },
+    "description": "Сканирование документов, OCR, перевод в PDF/A, подготовка к архивному хранению",
+    "openingHours": "Mo-Fr 09:00-18:00",
+    "priceRange": "₽₽"
+  }
+  </script>
+  <style>
+    :root{
+      --bg:#0b1220; /* slate-950 */
+      --panel:#0f172a; /* slate-900 */
+      --muted:#94a3b8; /* slate-400 */
+      --text:#e5e7eb; /* gray-200 */
+      --accent:#38bdf8; /* sky-400 */
+      --accent-2:#22d3ee; /* cyan-400 */
+      --ok:#10b981; /* emerald-500 */
+      --warn:#f59e0b; /* amber-500 */
+      --err:#ef4444; /* red-500 */
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.03);
+      --maxw:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 75% -50%, rgba(56,189,248,.15), transparent), var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px}
+    header{position:sticky;top:0;z-index:10;background:linear-gradient(180deg, rgba(11,18,32,.9), rgba(11,18,32,.6));backdrop-filter:blur(8px);border-bottom:1px solid rgba(148,163,184,.12)}
+    header .bar{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .logo{width:36px;height:36px;display:grid;place-items:center;background:#0f172a;border-radius:12px;box-shadow:var(--shadow)}
+    nav{display:flex;gap:18px;flex-wrap:wrap}
+    nav a{opacity:.9}
+    .cta-btn{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#001827;padding:10px 16px;border-radius:999px;font-weight:700;border:none;cursor:pointer;box-shadow:var(--shadow)}
+    .cta-btn:hover{transform:translateY(-1px)}
+    .hero{padding:72px 0;display:grid;gap:28px;align-items:center}
+    .hero h1{font-size:clamp(28px,4vw,48px);line-height:1.15;margin:0}
+    .hero p{color:var(--muted);margin:0}
+    .hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.0));border:1px solid rgba(148,163,184,.12);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap}
+    .badge{border:1px solid rgba(148,163,184,.2);border-radius:999px;padding:6px 10px;color:#cbd5e1;font-size:13px}
+    .section{padding:56px 0}
+    .section h2{font-size:clamp(22px,3vw,34px);margin:0 0 16px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .feature{display:grid;gap:8px}
+    .feature p{color:var(--muted);margin:0}
+    .icon{width:28px;height:28px}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .step{position:relative;padding:18px;border-radius:14px;border:1px dashed rgba(148,163,184,.25)}
+    .step b{display:block;margin-bottom:4px}
+    .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .price-card{padding:22px;border-radius:16px;border:1px solid rgba(148,163,184,.2);background:rgba(15,23,42,.6)}
+    .price-card h3{margin:0}
+    .price-card ul{margin:12px 0 0 18px;color:var(--muted)}
+    .price{font-size:28px;font-weight:800;margin:8px 0}
+    .highlight{outline:2px solid rgba(56,189,248,.4)}
+    .faq{display:grid;gap:10px}
+    details{border:1px solid rgba(148,163,184,.2);border-radius:12px;padding:12px;background:rgba(15,23,42,.5)}
+    summary{cursor:pointer;font-weight:600}
+    .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+    form{display:grid;gap:10px}
+    input,textarea,select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(148,163,184,.3);background:rgba(15,23,42,.6);color:var(--text)}
+    label{font-weight:600}
+    .note{font-size:14px;color:var(--muted)}
+    footer{border-top:1px solid rgba(148,163,184,.12);padding:28px 0;color:var(--muted)}
+    .grid-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;opacity:.9}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.25);color:#e0f2fe}
+    @media (max-width:1000px){.hero .grid,.features,.process,.price-grid,.contact{grid-template-columns:1fr}.grid-logos{grid-template-columns:repeat(3,1fr)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container bar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- Inline SVG logo -->
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="7" width="13" height="13" rx="2"/>
+            <path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/>
+          </svg>
+        </div>
+        <span>ИП Павловский А.Ю.</span>
+      </div>
+      <nav>
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#prices">Тарифы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="cta-btn" onclick="document.getElementById('lead').scrollIntoView({behavior:'smooth'})">Заказать</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="grid">
+        <div class="card">
+          <div class="badges">
+            <span class="badge">PDF/A для долгосрочного хранения</span>
+            <span class="badge">OCR/распознавание текста</span>
+            <span class="badge">Конфиденциальность и NDA</span>
+          </div>
+          <h1>Сканирование документов и перевод в архивную форму</h1>
+          <p>Профессиональная оцифровка: от ведомостей и договоров до архивных дел. Готовим файлы к хранению и поиску: вычитка OCR, структурирование, именование, шифрованная передача.</p>
+          <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+            <a class="cta-btn" href="#lead">Получить расчёт</a>
+            <span class="chip" title="Обычно в течение 24–72 часов">Сроки по договоренности</span>
+          </div>
+        </div>
+        <div class="card" aria-label="Визуализация услуги">
+          <svg viewBox="0 0 640 360" role="img" aria-label="Сканер, документы и PDF/A" width="100%" height="auto">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#38bdf8" stop-opacity="0.2"/>
+                <stop offset="1" stop-color="#22d3ee" stop-opacity="0.5"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="640" height="360" rx="18" fill="url(#g)"/>
+            <g fill="none" stroke="#e5e7eb" stroke-width="2" opacity="0.85">
+              <rect x="120" y="70" width="400" height="220" rx="12"/>
+              <path d="M140 110h200m-200 36h160m-160 36h120m-120 36h80"/>
+              <rect x="360" y="120" width="140" height="110" rx="10"/>
+              <path d="M360 158h140M360 182h140M360 206h100"/>
+            </g>
+            <g>
+              <rect x="440" y="260" width="90" height="40" rx="8" fill="#ef4444"/>
+              <text x="485" y="286" fill="#fff" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">PDF/A</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section container">
+      <h2>Услуги</h2>
+      <div class="features">
+        <div class="feature card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7a2 2 0 0 1 2-2h9l5 5v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M14 3v4a2 2 0 0 0 2 2h4"/></svg>
+          <b>Сканирование и выравнивание</b>
+          <p>Автоподбор формата (A4–A3), выравнивание, кадрирование, очистка фона, удаление «скоб» и артефактов.</p>
+        </div>
+        <div class="feature card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M7 21h10"/><path d="M12 17v4"/></svg>
+          <b>OCR и поиск</b>
+          <p>Распознавание текста (рус/eng), многостраничные PDF с возможностью полнотекстового поиска.</p>
+        </div>
+        <div class="feature card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 1v22"/><path d="M5 8h14"/><path d="M3 12h18"/><path d="M5 16h14"/></svg>
+          <b>PDF/A и структурирование</b>
+          <p>Перевод в PDF/A для долгосрочного хранения, оглавления, закладки, нумерация дел и корректные имена файлов.</p>
+        </div>
+        <div class="feature card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M2 11h20"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg>
+          <b>Скан-книги и архивы</b>
+          <p>Оцифровка подшивок, книг и архивных дел с сохранением порядка, разворотов и разделителей.</p>
+        </div>
+        <div class="feature card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          <b>Конфиденциальность</b>
+          <p>Работа по NDA, шифрование при передаче, удаление исходников по акту сдачи.</p>
+        </div>
+        <div class="feature card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18"/><path d="M6 7v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+          <b>Выемка и упаковка</b>
+          <p>Заберём документы, вернём отсортированными: коробки/папки, ярлыки, описи.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section container">
+      <h2>Как мы работаем</h2>
+      <div class="process">
+        <div class="step card"><b>1. Оценка</b><div>Вы присылаете фото примеров или объём (листы/дела). Делаем расчёт и согласуем сроки.</div></div>
+        <div class="step card"><b>2. Логистика</b><div>Забираем документы или принимаем у нас. Фиксируем порядок и идентификаторы.</div></div>
+        <div class="step card"><b>3. Оцифровка</b><div>Сканирование, OCR, PDF/A, контроль качества: читаемость, поворот, порядок.</div></div>
+        <div class="step card"><b>4. Передача</b><div>Передаём по защищённой ссылке/носителю. Подписываем акт. Удаляем временные копии.</div></div>
+      </div>
+    </section>
+
+    <section id="prices" class="section container">
+      <h2>Тарифы</h2>
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>Базовый</h3>
+          <div class="price">от 4 ₽/лист</div>
+          <ul>
+            <li>Сканирование A4/A3</li>
+            <li>Подрезка и выравнивание</li>
+            <li>PDF (без OCR)</li>
+          </ul>
+        </div>
+        <div class="price-card highlight">
+          <h3>Стандарт</h3>
+          <div class="price">от 7 ₽/лист</div>
+          <ul>
+            <li>Сканирование + OCR</li>
+            <li>PDF/A (архивное)</li>
+            <li>Именование и структура папок</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Архив PRO</h3>
+          <div class="price">индивидуально</div>
+          <ul>
+            <li>Скан-книги/подшивки</li>
+            <li>Оглавления, закладки</li>
+            <li>Шифрование, NDA, логистика</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">* Цены ориентировочные и зависят от объёма, состояния документов, требований к именованию и индексации.</p>
+    </section>
+
+    <section class="section container">
+      <h2>Для кого</h2>
+      <div class="features">
+        <div class="feature card"><b>Бухгалтерия и кадры</b><p>Лицевые счета, приказы, Т-2, договоры, счета-фактуры.</p></div>
+        <div class="feature card"><b>Юристы и архивы</b><p>Дела, судебные материалы, акты, протоколы, переписка.</p></div>
+        <div class="feature card"><b>Строительство и техдок</b><p>Сметы, исполнительная, схемы, акты КС.</p></div>
+      </div>
+    </section>
+
+    <section id="faq" class="section container">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details>
+          <summary>В каком формате вы отдаёте файлы?</summary>
+          <div>Обычно — PDF/A с текстовым слоем (OCR). По запросу — TIFF/JPEG, Excel/CSV для извлечённых таблиц.</div>
+        </details>
+        <details>
+          <summary>Можно ли передать файлы безопасно?</summary>
+          <div>Да. Предоставляем шифрованные ссылки, архивы с паролем или физический носитель. Подписываем NDA.</div>
+        </details>
+        <details>
+          <summary>Сохраняете ли вы копии документов?</summary>
+          <div>Только на период работ. После передачи и подписания акта временные копии удаляются.</div>
+        </details>
+        <details>
+          <summary>Даете ли вы опись и структуру?</summary>
+          <div>Да. По согласованию формируем структуру папок, закладки, нумерацию и опись.</div>
+        </details>
+      </div>
+    </section>
+
+    <section id="contacts" class="section container">
+      <h2>Контакты</h2>
+      <div class="contact">
+        <div class="card">
+          <p><b>ИП Павловский А.Ю.</b></p>
+          <p>Тел.: <a href="tel:+79991234567">+7 (999) 123‑45‑67</a><br>Email: <a href="mailto:info@pavlovsky-scan.ru">info@pavlovsky-scan.ru</a></p>
+          <p class="note">График: Пн–Пт 09:00–18:00</p>
+          <p class="note">Адрес: укажите фактический адрес/город</p>
+          <div class="badges"><span class="badge">ИП ОГРНИП/ИНН — впишите</span><span class="badge">Работа по договору</span></div>
+        </div>
+        <div class="card" id="lead">
+          <form id="leadForm" onsubmit="return handleSubmit(event)">
+            <label for="name">Ваше имя</label>
+            <input id="name" name="name" placeholder="Иван" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+            <label for="volume">Примерный объём</label>
+            <select id="volume" name="volume">
+              <option value="до 1000 листов">до 1 000 листов</option>
+              <option value="1-10 тыс. листов">1–10 тыс. листов</option>
+              <option value="10-100 тыс. листов">10–100 тыс. листов</option>
+              <option value=">100 тыс. листов">&gt; 100 тыс. листов</option>
+            </select>
+            <label for="msg">Комментарий</label>
+            <textarea id="msg" name="msg" rows="4" placeholder="Требуется PDF/A, OCR, именование по шаблону..." ></textarea>
+            <button class="cta-btn" type="submit">Отправить запрос</button>
+            <p id="formNote" class="note">Мы ответим на почту в ближайшее рабочее время.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+        <span>© <span id="year"></span> ИП Павловский А.Ю.</span>
+        <span>Политика конфиденциальности · Обработка персональных данных</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const yearEl = document.getElementById('year');
+    yearEl && (yearEl.textContent = new Date().getFullYear());
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const data = Object.fromEntries(new FormData(form).entries());
+      // ⚠️ Замените email ниже на ваш рабочий
+      const to = 'info@pavlovsky-scan.ru';
+      const subject = encodeURIComponent('Запрос на оцифровку — ' + (data.name||''));
+      const body = encodeURIComponent(
+        `Имя: ${data.name}\nEmail: ${data.email}\nОбъём: ${data.volume}\nКомментарий: ${data.msg}`
+      );
+      const mailto = `mailto:${to}?subject=${subject}&body=${body}`;
+      // Пытаемся открыть почтовый клиент пользователя
+      window.location.href = mailto;
+      const note = document.getElementById('formNote');
+      if(note){
+        note.textContent = 'Форма отправлена через ваш почтовый клиент. Если окно не открылось — напишите нам на ' + to + '.';
+      }
+      form.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
